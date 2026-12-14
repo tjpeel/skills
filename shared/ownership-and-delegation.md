@@ -2,8 +2,8 @@
 
 The invoking skill sets the task, authority and permitted paths. Work directly
 when the task is small, delegation adds no value and the coordinator's settings
-fit. Delegate substantial routine work when a cheaper model or lower effort can
-handle it reliably.
+fit. Delegate substantial routine work when the handoff saves time or cost
+and the delegate can handle it reliably.
 
 ## Classify the responsibility
 
@@ -19,6 +19,29 @@ not fixed effort requirements.
 | `high` | Consequential judgement, substantive review or material failure risks. |
 | `xhigh` | Difficult synthesis of a small, complete evidence packet. |
 | `max` | Sustained difficult investigation or complete-diff review. |
+
+## Choose the model
+
+Apply the user's explicit model restrictions first. Carry the preference and
+its scope into every permitted handoff and reassignment. A preference changes
+neither the authority to delegate nor the access granted to a delegate.
+
+- **Inherit** keeps the coordinator's model for every child. Choose effort
+  separately. A request to keep the same settings also preserves effort.
+- **Balanced** is the default. Keep the coordinator's model for judgement,
+  ambiguity and consequential decisions. Use a cheaper model for routine
+  work with clear inputs and results the coordinator can check easily.
+- **Economy** also favours cheaper models for larger, well-defined tasks
+  with reliable checks. Keep difficult diagnosis, architectural decisions
+  and consequential review on the coordinator's model.
+
+Use the runtime guide to resolve a skill's suggested profile to an available
+model with the required access and effort. Where inheritance is unsupported,
+use a verified same-model equivalent for an explicit inherit request. If none
+exists, work directly where permitted or report the blocker. For balanced
+and economy, use the runtime's normal choice if no suitable cheaper option
+is available. Avoid switching to a more expensive model when the coordinator
+already uses an economical one. Report uncertainty about cost or availability.
 
 Read the applicable CLI guide for model choices, profile names and discovery:
 
@@ -36,7 +59,7 @@ Record each handoff's responsibility, access, model, effort, selection evidence
 and completion condition. Justify a stronger model or higher supported effort.
 Preserve user model restrictions and skill authority. SDLC lead flags configure the lead; installed
 profiles configure delegates. Skills do not change the coordinating chat's
-settings. The agents catalogue's `model-policy` generates explicit selections;
+settings. The agents catalogue's `model-policy` generates profile definitions;
 it neither classifies tasks nor needs invoking at skill runtime. Report unsupported
 effort settings as unavailable.
 
